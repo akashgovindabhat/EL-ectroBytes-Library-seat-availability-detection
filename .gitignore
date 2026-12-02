@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+findmyseat/node_modules/
+findmyseat/dist/
+.env
+*.pt
+*.jpg
+*.png
+status.json
