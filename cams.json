@@ -1,3 +1,3 @@
 [
-    {"name": "laptopcam", "source":0, "seats":"seats_laptop.json"}
+    {"name": "videofootage", "source":"testvideo2.mp4", "seats":"seats_video.json"}
 ]
